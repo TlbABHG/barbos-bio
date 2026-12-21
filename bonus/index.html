@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06070A">
+<title>Barbos Analytic · Machines à sous</title>
+<meta name="description" content="Le canal Telegram machines à sous de Barbos Analytic : bonus, free spins et nouveautés. Réservé aux 18 ans et plus.">
+<meta property="og:title" content="Barbos Analytic · Machines à sous">
+<meta property="og:description" content="Le canal Telegram machines à sous de Barbos Analytic : bonus, free spins et nouveautés.">
+<meta property="og:image" content="https://barbos-analytic.com/images/pp.webp">
+<meta property="og:url" content="https://barbos-analytic.com/bonus/">
+<link rel="icon" href="../images/pp.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#06070A;
+    --line:rgba(242,243,245,.09); --line-strong:rgba(242,243,245,.18);
+    --blue:#2861FF; --blue-hi:#5B8BFF; --blue-soft:rgba(40,97,255,.16);
+    --gold:#E8B931;
+    --white:#F2F3F5;
+    --text:#F2F3F5; --muted:rgba(242,243,245,.66); --faint:rgba(242,243,245,.46);
+    /* signature du logo : bleu | lame dorée | blanc */
+    --split:linear-gradient(100deg,var(--blue) 0 49%,var(--gold) 49% 50.6%,var(--white) 50.6% 100%);
+    --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+
+  /* ---------- fond : hachures diagonales + halos bleus ---------- */
+  .bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:repeating-linear-gradient(135deg,rgba(242,243,245,.024) 0 1px,transparent 1px 28px)}
+  .bg-blob{position:fixed;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0;will-change:transform}
+  .bg-blob-1{top:-160px;left:50%;margin-left:-260px;width:520px;height:420px;
+    background:radial-gradient(circle,rgba(40,97,255,.55),rgba(40,97,255,0) 70%);animation:drift1 22s ease-in-out infinite}
+  .bg-blob-2{bottom:-180px;right:-120px;width:460px;height:460px;
+    background:radial-gradient(circle,rgba(232,185,49,.14),rgba(232,185,49,0) 70%);animation:drift2 26s ease-in-out infinite}
+  @keyframes drift1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,30px) scale(1.1)}}
+  @keyframes drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-60px,-40px) scale(1.08)}}
+
+  .page{position:relative;z-index:1;width:100%;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:56px 20px 40px}
+
+  /* ---------- en-tête ---------- */
+  .hero{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:24px}
+  .blade{position:absolute;top:-70px;left:50%;width:2px;height:260px;margin-left:-1px;z-index:-1;
+    background:linear-gradient(180deg,rgba(232,185,49,0),rgba(232,185,49,.55) 45%,rgba(232,185,49,0));
+    transform:rotate(38deg);filter:blur(.3px)}
+  .logo{width:112px;height:112px;border-radius:50%;object-fit:cover;
+    border:2px solid rgba(91,139,255,.6);
+    box-shadow:0 0 0 7px rgba(40,97,255,.08),0 0 46px rgba(40,97,255,.45),0 12px 28px rgba(0,0,0,.6)}
+  .title{display:flex;flex-direction:column;align-items:center;gap:7px}
+  h1{margin:0;font-size:30px;font-weight:900;letter-spacing:-.8px;line-height:1.05;text-align:center}
+  h1 span{color:var(--blue-hi)}
+  .tagline{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:3.2px;text-transform:uppercase;color:var(--muted)}
+  .tagline i{width:2px;height:13px;border-radius:1px;background:var(--gold);transform:skewX(-24deg)}
+
+  .pill{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;margin-bottom:26px;
+    border:1px solid var(--line-strong);background:rgba(14,17,23,.7);font-size:12.5px;color:var(--text)}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2.4s ease-out infinite}
+  .pill b{color:var(--gold);font-weight:800;letter-spacing:.4px}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,185,49,.55)}70%{box-shadow:0 0 0 8px rgba(232,185,49,0)}100%{box-shadow:0 0 0 0 rgba(232,185,49,0)}}
+
+  /* ---------- carte ---------- */
+  .card{position:relative;overflow:hidden;width:100%;max-width:380px;border-radius:20px;padding:32px 24px;
+    background:linear-gradient(180deg,#11151D 0%,#0B0E14 100%);border:1px solid var(--line);
+    box-shadow:0 24px 60px rgba(0,0,0,.55)}
+  .card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--split)}
+  .card::after{content:"";position:absolute;top:-120px;right:-120px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(40,97,255,.16),rgba(40,97,255,0) 70%);pointer-events:none}
+  .stack{position:relative;z-index:1;display:flex;flex-direction:column;gap:22px}
+
+  .card-head{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+  h2{margin:0;font-size:21px;font-weight:800;letter-spacing:-.3px;color:var(--white)}
+  .card-head p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+
+  /* trois rouleaux « 7 » aux couleurs du logo : bleu, or, blanc */
+  .reels{display:flex;gap:6px;padding:7px;border-radius:15px;background:#05060A;border:1px solid var(--line-strong);
+    box-shadow:0 0 0 6px rgba(40,97,255,.10),0 10px 30px rgba(40,97,255,.35)}
+  .reel{position:relative;overflow:hidden;width:44px;height:54px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#05060A 0%,#1B2030 50%,#05060A 100%)}
+  .reel b{display:block;font-size:32px;font-weight:900;font-style:italic;line-height:1;animation:spin .9s cubic-bezier(.2,.8,.3,1.2) both}
+  .reel:nth-child(1) b{color:var(--blue-hi)}
+  .reel:nth-child(2) b{color:var(--gold);animation-delay:.15s}
+  .reel:nth-child(3) b{color:var(--white);animation-delay:.3s}
+  @keyframes spin{0%{transform:translateY(-160%)}100%{transform:translateY(0)}}
+
+  .checks{display:flex;flex-direction:column;gap:12px}
+  .check{display:flex;align-items:center;gap:11px;font-size:14.5px;color:var(--text)}
+  .check i{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    background:var(--blue-soft);border:1px solid rgba(91,139,255,.35)}
+
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;height:52px;margin-top:4px;border-radius:12px;font-weight:800;font-size:15px;
+    background:linear-gradient(180deg,#3A70FF 0%,#2457F2 100%);color:#fff;
+    box-shadow:0 10px 28px rgba(40,97,255,.42),inset 0 1px 0 rgba(255,255,255,.18);
+    transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 14px 34px rgba(40,97,255,.55),inset 0 1px 0 rgba(255,255,255,.18)}
+  .btn:active{transform:translateY(0) scale(.96);box-shadow:none}
+  .btn:focus-visible{outline:2px solid var(--blue-hi);outline-offset:3px}
+
+  @media (prefers-reduced-motion:reduce){
+    .bg-blob,.pill .dot,.reel b{animation:none}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+<div class="bg-blob bg-blob-1"></div>
+<div class="bg-blob bg-blob-2"></div>
+
+<div class="page">
+
+  <header class="hero">
+    <span class="blade" aria-hidden="true"></span>
+    <img class="logo" src="../images/pp.webp" alt="Barbos Analytic" width="112" height="112">
+    <div class="title">
+      <h1>Barbos <span>Analytic</span></h1>
+      <span class="tagline">Bonus <i aria-hidden="true"></i> Machines à sous</span>
+    </div>
+  </header>
+
+  <div class="pill">
+    <span class="dot" aria-hidden="true"></span>
+    <span>Accès <b>GRATUIT</b> au canal</span>
+  </div>
+
+  <main class="card">
+   <div class="stack">
+
+    <div class="card-head">
+      <div class="reels" aria-hidden="true">
+        <span class="reel"><b>7</b></span>
+        <span class="reel"><b>7</b></span>
+        <span class="reel"><b>7</b></span>
+      </div>
+      <h2>Canal Telegram</h2>
+      <p>Bonus de bienvenue en cash, revenue complémentaire vérifié, directement sur ton téléphone.</p>
+    </div>
+
+    <div class="checks">
+      <div class="check">
+        <i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#5B8BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></i>
+        <span>chaque jour — la stratégie actuelle avec le slot du jour</span>
+      </div>
+      <div class="check">
+        <i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#5B8BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></i>
+        <span>des instructions précises : où, comment et avec quel montant</span>
+      </div>
+      <div class="check">
+        <i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#5B8BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></i>
+        <span>uniquement ce que j’ai testé moi-même</span>
+      </div>
+    </div>
+
+    <a href="https://t.me/barbos_analyticbot" class="btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+      Rejoindre le Telegram
+    </a>
+   </div>
+  </main>
+
+</div>
+
+</body>
+</html>
