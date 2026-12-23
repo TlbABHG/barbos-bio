@@ -65,10 +65,7 @@
   .vid-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding:16px 18px}
   .vid-head h2{font-size:17px;text-transform:none;letter-spacing:-.01em}
   .vid-head span{font-size:12.5px;font-weight:600;color:var(--muted)}
-  .vid-soon{position:relative}
-  .vid-soon img{display:block;width:100%;height:auto;aspect-ratio:16/9;opacity:.55}
-  .vid-soon span{position:absolute;left:50%;bottom:6%;translate:-50% 0;padding:11px 18px;border-radius:999px;background:rgba(6,9,20,.88);
-    box-shadow:inset 0 0 0 1px rgba(124,187,255,.5);font-size:14px;font-weight:800;white-space:nowrap}
+  .vid-player{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0A0B0F}
   .vid-cap{padding:14px 18px 16px;font-size:13.5px;line-height:1.5;color:var(--muted)}
 
   /* bloc « Réclamer mes 20 € » en bas */
@@ -198,9 +195,11 @@
     <section id="tuto" class="vid rv">
       <div class="vid-head">
         <h2>Déposer sur Stake : le tuto en vidéo</h2>
+        <span>2 min</span>
       </div>
-      <!-- La vidéo arrivera ici -->
-      <div class="vid-soon"><img src="../images/tuto-depot.jpg" alt="" width="1280" height="720"><span>Vidéo bientôt disponible</span></div>
+      <video class="vid-player" controls playsinline preload="none" poster="../images/tuto-depot.jpg" width="1920" height="1080">
+        <source src="../videos/tuto-depot.mp4" type="video/mp4">
+      </video>
       <p class="vid-cap">Acheter de la crypto sur Trust Wallet, la déposer sur Stake, puis la retirer : tout le tuto pas à pas.</p>
     </section>
 
