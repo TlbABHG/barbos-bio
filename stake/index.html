@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0B0F">
+<title>20 € offerts sur Stake · Barbos Analytic</title>
+<meta name="description" content="Dépose 20 € sur Stake avec le code barbosanalytic : 20 € offerts. Le tuto pas à pas pour créer ton compte et faire ton premier dépôt.">
+<meta property="og:title" content="20 € offerts sur Stake · Barbos Analytic">
+<meta property="og:description" content="Dépose 20 € sur Stake avec le code barbosanalytic : 20 € offerts. Le tuto pas à pas pour créer ton compte et faire ton premier dépôt.">
+<meta property="og:image" content="https://barbos-analytic.com/images/pp.webp">
+<meta property="og:url" content="https://barbos-analytic.com/stake/">
+<link rel="icon" href="../images/pp.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter+Tight:ital,wght@0,700;0,800;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  /* ---------- page « Tuto dépôt Stake » ---------- */
+  .st-main{padding-bottom:70px}
+
+  /* en-tête : Stake × Barbos, gros montant */
+  .st-hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 0 34px}
+  .duo{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .duo .stake{height:44px;width:auto}
+  .duo .x{font-size:15px;font-weight:700;color:var(--muted)}
+  .duo .bb{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:900;font-size:24px;line-height:1;letter-spacing:.03em;text-transform:uppercase}
+  .duo .bb img{width:30px;height:30px;border-radius:9px}
+  .duo .bb span{color:var(--blue-hi)}
+  .st-hero h1{display:flex;flex-direction:column;align-items:center}
+  .big-amt{display:block;font-family:var(--head);font-weight:900;font-size:clamp(96px,27vw,156px);line-height:.9;letter-spacing:-.05em;color:transparent;
+    background:linear-gradient(180deg,#fff 28%,#A9CCFF 64%,#4DA3FF);-webkit-background-clip:text;background-clip:text;
+    filter:drop-shadow(0 3px 0 #5B8BFF) drop-shadow(0 3px 0 #2861FF) drop-shadow(0 18px 28px rgba(40,97,255,.5))}
+  .big-sub{margin-top:4px;font-family:var(--head);font-weight:900;font-size:clamp(24px,6.6vw,34px);line-height:1.05;letter-spacing:-.01em;text-transform:uppercase}
+  .st-pill{display:inline-flex;align-items:center;gap:8px;margin-top:16px;height:34px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.04);
+    box-shadow:inset 0 0 0 1px var(--line-2);font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#D9DEE8}
+  .st-pill svg{color:var(--blue-hi)}
+  .st-lead{max-width:430px;margin-top:16px;font-size:16px;font-weight:600;line-height:1.5;color:#E6E8EE}
+  .st-lead b{color:#fff;font-weight:800}
+  .st-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+  .go-stake{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:999px;background:linear-gradient(180deg,#3FA0FF,#1D7BEA);
+    font-weight:800;font-size:15.5px;box-shadow:0 12px 30px -10px rgba(40,140,255,.9),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .15s}
+  .go-stake:hover{transform:translateY(-2px)}
+  .code-chip{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 16px;border-radius:14px;background:rgba(10,20,40,.6);
+    border:1.5px dashed rgba(124,187,255,.55);cursor:pointer;transition:border-color .15s,background .15s}
+  .code-chip:hover{border-color:#7CBBFF;background:rgba(20,40,70,.6)}
+  .code-chip small{font-size:12.5px;font-weight:600;color:var(--muted)}
+  .code-chip b{font-family:var(--head);font-weight:900;font-size:17px;letter-spacing:.01em}
+  .code-chip svg{color:#7CBBFF}
+
+  /* étapes */
+  .st-head{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin:10px 0 18px}
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .step{position:relative;padding:18px 16px 18px;border-radius:18px;background:linear-gradient(180deg,#14171F,#0F1117);box-shadow:inset 0 0 0 1px var(--line-2)}
+  .step.hl{background:linear-gradient(180deg,#10233C,#0C1626);box-shadow:inset 0 0 0 1px rgba(91,139,255,.5),0 0 40px -22px rgba(40,97,255,.9)}
+  .num{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(40,97,255,.15);box-shadow:inset 0 0 0 1px rgba(91,139,255,.5);
+    font-family:var(--head);font-weight:900;font-size:14px;color:#8FB0FF}
+  .step b{display:block;margin-top:14px;font-family:var(--head);font-weight:900;font-size:17px;line-height:1.2}
+  .step p{margin-top:5px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+  .step a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+  /* tuto vidéo */
+  .vid{margin-top:22px;border-radius:22px;overflow:hidden;background:#0F1117;box-shadow:inset 0 0 0 1px rgba(91,139,255,.38),0 0 50px -24px rgba(40,97,255,.9)}
+  .vid-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding:16px 18px}
+  .vid-head h2{font-size:17px;text-transform:none;letter-spacing:-.01em}
+  .vid-head span{font-size:12.5px;font-weight:600;color:var(--muted)}
+  .vid-soon{position:relative}
+  .vid-soon img{display:block;width:100%;height:auto;aspect-ratio:16/9;opacity:.55}
+  .vid-soon span{position:absolute;left:50%;bottom:6%;translate:-50% 0;padding:11px 18px;border-radius:999px;background:rgba(6,9,20,.88);
+    box-shadow:inset 0 0 0 1px rgba(124,187,255,.5);font-size:14px;font-weight:800;white-space:nowrap}
+  .vid-cap{padding:14px 18px 16px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+
+  /* bloc « Réclamer mes 20 € » en bas */
+  .help{margin-top:22px;padding:24px 20px 26px;border-radius:22px;
+    background:radial-gradient(110% 120% at 0% 0%,rgba(42,171,238,.32),transparent 60%),linear-gradient(160deg,#16306E,#101A3A 70%);
+    box-shadow:inset 0 0 0 1px rgba(124,200,255,.38),0 4px 0 #0E2152}
+  .help h2{font-size:clamp(22px,5.6vw,28px)}
+  .help h2 span{color:#8FD3FF}
+  .help p{margin-top:8px;font-size:15px;font-weight:600;line-height:1.5;color:#E6ECFB}
+  .help ul{display:grid;gap:8px;margin:16px 0 22px;padding:0;list-style:none}
+  .help li{position:relative;padding-left:18px;font-size:14px;line-height:1.5;color:#C3CFEE}
+  .help li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;border-radius:50%;background:#8FD3FF}
+  .help .btn{--c:#8FD3FF;--g:rgba(143,211,255,.45)}
+
+  @media (max-width:560px){
+    .steps{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- Icônes réutilisées -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10.5 12 4l8 6.5V20h-5.5v-6h-5v6H4z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3A9 9 0 1 0 21 11.5"/><path d="M12 7.2A4.8 4.8 0 1 0 16.8 12"/><path d="M12 12 17.5 6.5M17.5 6.5V3.6L20.3 1.8V3.7H22.2L20.4 6.5Z"/></g><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-rugby" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><ellipse cx="12" cy="12" rx="10" ry="6.2" transform="rotate(-45 12 12)"/><path d="M8.6 15.4 15.4 8.6M9.4 12.8l1.8 1.8M11.1 11.1l1.8 1.8M12.8 9.4l1.8 1.8"/></g></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></g></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8H8a2.5 2.5 0 1 1 0-5c2.5 0 4 5 4 5zm0 0h4a2.5 2.5 0 1 0 0-5c-2.5 0-4 5-4 5z"/></g></symbol>
+</svg>
+
+<div class="sky" aria-hidden="true"></div>
+<canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+<!-- ===== Barre du haut ===== -->
+<header class="top">
+  <button class="icon-btn" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="brand" href="../" aria-label="Barbos Analytic, accueil">
+    <img src="../images/pp.webp" alt="" width="32" height="32">
+    <span>Barbos <span>Analytic</span></span>
+  </a>
+  <div class="notch">
+    <a class="tg-pill" href="https://t.me/barbos_analyticbot">
+      <i><svg width="17" height="17" aria-hidden="true"><use href="#i-tg" color="#fff"/></svg></i>
+      Telegram
+    </a>
+  </div>
+</header>
+
+<!-- ===== Menu latéral ===== -->
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Menu" inert>
+  <div class="drawer-head">
+    <button class="icon-btn" id="closeBtn" type="button" aria-label="Fermer le menu">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <span class="brand"><img src="../images/pp.webp" alt="" width="32" height="32"><span>Barbos <span>Analytic</span></span></span>
+  </div>
+
+  <a class="nav-item" href="../"><svg width="18" height="18" aria-hidden="true"><use href="#i-home"/></svg>Accueil</a>
+
+  <div class="nav-label">Offres <a href="../#offres">Tout voir</a></div>
+  <a class="nav-item active" href="./" aria-label="Stake, 20 € offerts"><img class="nav-logo-stake" src="../images/stake-logo.png" alt="" width="132" height="70"><span class="badge badge-blue">20 € offerts</span></a>
+
+  <div class="nav-label">Telegram</div>
+  <a class="nav-item" href="https://t.me/barbos_analyticbot"><svg width="18" height="18" aria-hidden="true"><use href="#i-target"/></svg>Le plan X<span class="badge badge-blue">Gratuit</span></a>
+  <a class="nav-item" href="https://t.me/Barbos_Analyticc"><svg width="18" height="18" aria-hidden="true"><use href="#i-rugby"/></svg>Pronos rugby<span class="badge badge-gold">Gratuit</span></a>
+
+  <div class="drawer-foot">
+    <a class="drawer-cta" href="https://t.me/barbos_analyticbot"><svg width="18" height="18" aria-hidden="true"><use href="#i-tg"/></svg>Rejoindre le Telegram</a>
+  </div>
+</nav>
+
+<main class="st-main">
+
+  <!-- ===== En-tête ===== -->
+  <section class="st-hero wrap">
+    <div class="duo rv">
+      <img class="stake" src="../images/stake-logo.png" alt="Stake" width="132" height="70">
+      <span class="x">×</span>
+      <span class="bb"><img src="../images/pp.webp" alt="" width="30" height="30">Barbos <span>Analytic</span></span>
+    </div>
+    <h1 class="rv"><span class="big-amt">20 €</span><span class="big-sub">offerts sur Stake</span></h1>
+    <span class="st-pill rv"><svg width="15" height="15" aria-hidden="true"><use href="#i-gift"/></svg>Offre de bienvenue</span>
+    <p class="st-lead rv">Dépose <b>20 €</b> sur Stake avec le code <b>barbosanalytic</b> : <b>20 € offerts</b>.</p>
+    <div class="st-cta rv">
+      <a class="go-stake" href="https://stake.com/?c=BarbosAnalytics&offer=barbosanalytic" target="_blank" rel="noopener sponsored">Créer mon compte Stake <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="code-chip" type="button" data-copy="barbosanalytic" aria-label="Copier le code barbosanalytic">
+        <small>Code</small><b class="copy-label">barbosanalytic</b><svg width="17" height="17" aria-hidden="true"><use href="#i-copy"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== Étapes ===== -->
+  <section id="etapes" class="wrap">
+    <div class="st-head rv">
+      <p class="eyebrow dot">Le tuto</p>
+      <h2>En <span>4 étapes</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <span class="num">1</span>
+        <b>Crée ton compte</b>
+        <p>Avec le bouton ci-dessus et le code <strong>barbosanalytic</strong>.</p>
+      </div>
+      <div class="step rv">
+        <span class="num">2</span>
+        <b>Vérifie ton identité</b>
+        <p>Sur Stake, avec ta pièce d'identité et ta vraie adresse.</p>
+      </div>
+      <div class="step rv">
+        <span class="num">3</span>
+        <b>Dépose 20 €</b>
+        <p>Ton premier dépôt, 20 € ou plus.</p>
+      </div>
+      <div class="step hl rv">
+        <span class="num">4</span>
+        <b>Récupère tes 20 €</b>
+        <p>Communique-nous ton pseudo Stake par message sur Telegram : <a href="https://t.me/Barbos_Analytic">@Barbos_Analytic</a></p>
+      </div>
+    </div>
+
+    <!-- ===== Tuto vidéo ===== -->
+    <section id="tuto" class="vid rv">
+      <div class="vid-head">
+        <h2>Déposer sur Stake : le tuto en vidéo</h2>
+      </div>
+      <!-- La vidéo arrivera ici -->
+      <div class="vid-soon"><img src="../images/tuto-depot.jpg" alt="" width="1280" height="720"><span>Vidéo bientôt disponible</span></div>
+      <p class="vid-cap">Acheter de la crypto sur Trust Wallet, la déposer sur Stake, puis la retirer : tout le tuto pas à pas.</p>
+    </section>
+
+    <!-- ===== Réclamer les 20 € ===== -->
+    <section id="reclamer" class="help rv">
+      <h2>Réclamer mes <span>20 €</span></h2>
+      <p>Envoie-nous ton pseudo Stake sur Telegram : on vérifie ton dépôt, puis tes 20 € arrivent sur ton compte Stake.</p>
+      <ul>
+        <li>Réponse en général sous 72 h.</li>
+        <li>Il faut avoir fait ton dépôt et vérifié ton identité sur Stake, sinon la demande est refusée. Après deux refus pour l'identité, c'est définitif.</li>
+        <li>Une seule offre par personne : avec un double compte, tu la perds.</li>
+      </ul>
+      <a class="btn" href="https://t.me/Barbos_Analytic">Envoyer mon pseudo</a>
+    </section>
+  </section>
+
+</main>
+
+<!-- ===== Pied de page ===== -->
+<footer>
+  <div class="f-in">
+    <div class="f-grid">
+      <div class="f-brand">
+        <span class="brand"><img src="../images/pp.webp" alt="" width="32" height="32"><span>Barbos <span>Analytic</span></span></span>
+        <p>Mes offres de bienvenue casino et mon Telegram, au même endroit.</p>
+      </div>
+      <div class="f-col">
+        <h4>Le site</h4>
+        <a href="../#offres">Les offres</a>
+        <a href="./">Stake</a>
+      </div>
+      <div class="f-col">
+        <h4>Telegram</h4>
+        <a href="https://t.me/barbos_analyticbot">Le plan X</a>
+        <a href="https://t.me/Barbos_Analyticc">Pronos rugby</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <p>© 2026 Barbos Analytic</p>
+      <p>18+ · Jouer comporte des risques : endettement, isolement, dépendance. Joue de manière responsable.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+
+</body>
+</html>
